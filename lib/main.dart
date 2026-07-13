@@ -13,7 +13,9 @@ class MyApp extends StatelessWidget {
       //name is the apps name
       title: 'Flutter Demo',
       theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.deepPurple)),
-      home: const MyHomePage(title: 'Flutter Demo Home Page'),
+      home: MaterialPage(
+        child: 
+      );
     );
   }
 }
