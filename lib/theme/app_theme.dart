@@ -12,4 +12,4 @@ class AppTheme {
       backgroundColor: Pallete.blueColor,
     ),
   );
-}
+} 
