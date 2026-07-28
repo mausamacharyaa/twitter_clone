@@ -26,18 +26,17 @@ class _LoginViewState extends State<LoginView> {
           child: Column(
             children: [
               // Email
-              AuthField(controller: emaiilTextEditingController,
-               hintText: 'Email'
-               ),
-               const SizedBox(height: 25,),
-               //Password
-               AuthField(controller: passWordTextEditingController,
-               hintText: 'Password'
-               ),
-               //Button
-               RoundedButton(onTap: Navigator , 
-               label: 'Done')
-               
+              AuthField(controller: emaiilTextEditingController, hintText: 'Email'),
+              const SizedBox(height: 25),
+              //Password
+              AuthField(controller: passWordTextEditingController, hintText: 'Password'),
+              //Button
+              RoundedButton(
+                onTap: () {
+                  
+                },
+                label: 'Done',
+              ),
             ],
           ),
         ),

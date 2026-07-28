@@ -16,5 +16,10 @@ class RoundedButton extends StatelessWidget {
   });
 
   @override
-  Widget build(BuildContext context) => Chip(label: Text(label));
+  Widget build(BuildContext context) => 
+  Chip(
+    label: 
+    Text(
+      label
+    ));
 }
